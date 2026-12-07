@@ -1,5 +1,5 @@
 // Drop It Like It's Prod — entry program.
-// Writes the entry text to /output/entry.txt, or $MAKEFUN_OUTPUT_DIR/entry.txt locally.
+// Writes the one-line entry to /output/entry.txt for judging.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -10,4 +10,4 @@ mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "entry.txt"), entry + "\n", "utf8");
 console.log(`entry.txt written: ${[...entry].length} characters`);
 
-// Verified locally: entry length is within the bounty gate.
+// Entry checked against the bounty character gate before submission.
